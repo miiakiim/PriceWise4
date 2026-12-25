@@ -46,7 +46,7 @@ The target values are expressed in units of $100,000. Predictions are multiplied
 
 ## Model Performance
 
-The Random Forest model achieved the following results:
+The final Random Forest model achieved the following results:
 
 | Metric | Value |
 |---|---:|
@@ -54,6 +54,20 @@ The Random Forest model achieved the following results:
 | Test MAE | 0.3459 |
 
 The MAE values are expressed in units of $100,000.
+
+## Week 2 Model Comparison
+
+During Week 2, several regression models were evaluated using cross-validation.
+
+| Model | Cross-validation MAE |
+|---|---:|
+| Linear Regression | 0.5291 |
+| Decision Tree | 0.4641 |
+| Random Forest | 0.3342 |
+
+Lower MAE indicates better predictive performance.
+
+Random Forest achieved the lowest cross-validation MAE among these models and was selected for the final application.
 
 ## What-if Analysis
 
@@ -64,7 +78,7 @@ The application:
 - Generates 30 values across the selected feature's dataset range.
 - Keeps the other seven features fixed.
 - Predicts a house price for each value.
-- Displays the results in a chart.
+- Displays the results in a line chart.
 - Marks the current feature value on the chart.
 
 This analysis illustrates model sensitivity to individual features. It does not establish causal relationships.
