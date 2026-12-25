@@ -188,6 +188,13 @@ Additional tests included:
 - Testing the What-if Explorer with different features.
 - Checking the display of the interactive housing map and feature importance chart.
 
+
+## Demo Video
+
+Watch the PriceWise4 application demo:
+
+[▶ Watch PriceWise4 Demo](demo/PriceWise4-demo.mp4)
+
 ## Screenshots
 
 ### House Price Prediction
