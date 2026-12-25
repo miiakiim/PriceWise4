@@ -1,6 +1,6 @@
-# PriceWise — California House Price Prediction
+# PriceWise4 — California House Price Prediction
 
-PriceWise is a machine learning web application that predicts California house prices using a trained Random Forest Regressor.
+PriceWise4 is a machine learning web application that predicts California house prices using a trained Random Forest Regressor.
 
 Built with Python and Streamlit, the application allows users to explore house price predictions, compare two houses, investigate how individual features affect predictions, and visualize housing locations across California.
 
@@ -60,10 +60,12 @@ The MAE values are expressed in units of $100,000.
 The What-if Explorer allows users to select one of the eight input features and examine how changing its value affects the model's predicted house price.
 
 The application:
+
 - Generates 30 values across the selected feature's dataset range.
 - Keeps the other seven features fixed.
 - Predicts a house price for each value.
-- Displays the results in an interactive exploration workflow with a chart and a marker for the current value.
+- Displays the results in a chart.
+- Marks the current feature value on the chart.
 
 This analysis illustrates model sensitivity to individual features. It does not establish causal relationships.
 
@@ -88,6 +90,7 @@ The map allows users to explore the geographic distribution of the dataset.
 The California Housing dataset is based on the 1990 U.S. Census.
 
 Therefore:
+
 - Predictions reflect historical housing patterns rather than current market conditions.
 - The model should not be used as a reliable estimate of present-day property values.
 - Geographic and housing features represent census block groups, not necessarily individual properties.
@@ -95,7 +98,7 @@ Therefore:
 ## Project Structure
 
 ```text
-PriceWise3/
+PriceWise4/
 │
 ├── app.py
 ├── price_model.joblib
@@ -103,7 +106,13 @@ PriceWise3/
 ├── README.md
 │
 ├── PriceWise_Week2_Better_Models.ipynb
-└── test_saved_model.ipynb
+├── test_saved_model.ipynb
+│
+└── screenshots/
+    ├── prediction.png
+    ├── what-if.png
+    ├── map.png
+    └── feature-importance.png
 ```
 
 ## Installation and Usage
@@ -111,13 +120,13 @@ PriceWise3/
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/miiakiim/PriceWise3.git
+git clone https://github.com/miiakiim/PriceWise4.git
 ```
 
 2. Navigate to the project directory:
 
 ```bash
-cd PriceWise3
+cd PriceWise4
 ```
 
 3. Install the required dependencies:
@@ -168,15 +177,19 @@ Additional tests included:
 ## Screenshots
 
 ### House Price Prediction
+
 ![Prediction](screenshots/prediction.png)
 
 ### What-if Explorer
+
 ![What-if Explorer](screenshots/what-if.png)
 
 ### California Housing Map
+
 ![Housing Map](screenshots/map.png)
 
 ### Feature Importance
+
 ![Feature Importance](screenshots/feature-importance.png)
 
 ## Limitations
