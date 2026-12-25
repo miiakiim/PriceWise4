@@ -15,7 +15,7 @@ st.set_page_config(
 )
 
 st.title("PriceWise — House Price Prediction")
-st.caption("Adjust the features below to estimate a California house price.")
+st.caption("Adjust the features in the sidebar to estimate a California house price.")
 st.info("""
 **Important Note:**
 This model is trained on California housing data
